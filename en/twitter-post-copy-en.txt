@@ -1,0 +1,16 @@
+Run any LLM or multi-agent workflow in production long enough, and you'll hit the same wall:
+Your rulebook grows longer, context costs climb, instruction-following decays, and you end up playing whack-a-mole where fixing 1 bug breaks 3 working flows.
+
+After learning the hard way in production, I open-sourced my governance framework: Rule Evolution Theory (v1.3) — a battle-tested, zero-fluff survival guide for evolving agent rules safely.
+
+Key ideas:
+1. First Axiom: Empirical practice is the sole criterion of truth. Every rule proposal is a hypothesis; real task results are the only verdict.
+2. Three-Tier Constitutional Isolation: Constitutional Layer (read-only, human authority) | Evolutionary Layer (hard context tax cap) | Archive Layer (offline, zero inference bandwidth).
+3. Five-Step Evolutionary Loop: Incidents only (no "good ideas") -> v1.3 Automated Dual-Run Probing -> Code Graduation (deterministic checks become zero-context scripts) -> Silent Ablation & Cold Storage (real-exposure TTL) -> Three-tier approval locking out reward hacking.
+4. Real-World Triage: When an automated reviewer leaked a "100°C" hallucination on a fan display and false-killed a valid product photo, we didn't pile on prompt rules—screen checks graduated to code, visual anchors became hard contracts, and sampling variance got a retry budget instead of a rule.
+5. Three Commandments of Going Live: Classify by mechanism (never symptom) | Trigger heavy governance only by hard numeric thresholds | Replace case-by-case approvals with a Four-Metric Dashboard.
+
+Open-source whitepaper (CC BY 4.0): [Link]
+
+"Systems evolve continuously, but the steering wheel stays in human hands."
+#LLM #MultiAgent #AIEngineering #AgentGovernance
